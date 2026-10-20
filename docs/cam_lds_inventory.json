@@ -1,0 +1,3594 @@
+{
+  "scan_time_utc": "2026-10-20T20:44:19.414989+00:00",
+  "base_directory": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET",
+  "scenarios": {
+    "scenario_1_pwnkit_sshkey": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_1_pwnkit_sshkey\\scenario_1_pwnkit_sshkey",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1193.06,
+            "lines": 44297,
+            "start_time": "2025-09-17T13:22:51",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 22.24,
+            "lines": 39,
+            "start_time": "2025-09-17T13:35:25.043711",
+            "end_time": "2025-09-17T13:58:04.535616"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 9.73,
+            "lines": 93,
+            "start_time": "2025-09-17 13:35:10",
+            "end_time": "2025-09-17 13:58:34"
+          },
+          "logs\\output.log": {
+            "size_kb": 90.24,
+            "lines": 1922,
+            "start_time": "2025-09-17 13:35:25",
+            "end_time": "2025-09-17 13:58:34"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.8,
+            "lines": 544,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 22.74,
+            "lines": 167,
+            "start_time": "2025-09-17T13:20:25.395706",
+            "end_time": "2025-09-17T14:13:39.861365"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 30.38,
+            "lines": 485,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 462.33,
+            "lines": 3569,
+            "start_time": "2025-05-23 06:09:12",
+            "end_time": "2025-09-17 13:24:01"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.31,
+            "lines": 38,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 58.0,
+            "lines": 565,
+            "start_time": "2025-09-17T13:20:25.394471",
+            "end_time": "2025-09-17T13:20:25.949854"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 182.61,
+            "lines": 1527,
+            "start_time": "2025-09-17T13:20:25.394197",
+            "end_time": "2025-09-17T14:13:39.625419"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.19,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.27,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 3.62,
+            "lines": 41,
+            "start_time": "2025-05-19 14:40:35.420805",
+            "end_time": "2025-09-17 13:20:24.974283"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 4.76,
+            "lines": 53,
+            "start_time": "2025-05-19 14:40:35.430781",
+            "end_time": "2025-09-17 13:20:24.975025"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "corpdns": {
+          "facts.json": {
+            "size_kb": 544.88,
+            "lines": 20341,
+            "start_time": "2025-09-17T14:13:06",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 33,
+            "start_time": "Sep 17 11:17:01",
+            "end_time": "Sep 17 14:13:08"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 5.49,
+            "lines": 100,
+            "start_time": "2025-09-17 13:16:51",
+            "end_time": "2025-09-17 13:16:51"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 118.45,
+            "lines": 914,
+            "start_time": "2025-09-17 13:16:47",
+            "end_time": "2025-09-17 13:17:09"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.44,
+            "lines": 590,
+            "start_time": "Sep 17 13:16:53",
+            "end_time": "Sep 17 13:27:58"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 953.37,
+            "lines": 11794,
+            "start_time": "2025-09-17T11:16:32.091",
+            "end_time": "Sep 17 14:13:08"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 4028.87,
+            "lines": 16564,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 13644.23,
+            "lines": 25339,
+            "start_time": "2025-09-17T11:16:34.804548",
+            "end_time": "2025-09-17T14:13:08.018858"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1747.16,
+            "lines": 22415,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 1.68,
+            "lines": 20,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 580.16,
+            "lines": 21389,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 2.73,
+            "lines": 26,
+            "start_time": "Sep 17 13:08:34",
+            "end_time": "Sep 17 13:59:19"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 9.68,
+            "lines": 149,
+            "start_time": null,
+            "end_time": "2025-09-17 13:17:22"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.34,
+            "lines": 1312,
+            "start_time": "2025-09-17 13:17:17",
+            "end_time": "2025-09-17 13:18:06"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 87.08,
+            "lines": 703,
+            "start_time": "Sep 17 13:17:23",
+            "end_time": "Sep 17 13:57:43"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.51,
+            "lines": 555,
+            "start_time": "Sep 17 13:18:03",
+            "end_time": "Sep 17 13:18:06"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 316.31,
+            "lines": 3173,
+            "start_time": "2025-09-17T13:07:41.754",
+            "end_time": "Sep 17 13:59:18"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 5327.18,
+            "lines": 22200,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.14,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 15651.68,
+            "lines": 24814,
+            "start_time": "2025-09-17T13:13:45.955300",
+            "end_time": "2025-09-17T13:59:20.067837"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 309.51,
+            "lines": 1496,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1945.4,
+            "lines": 24847,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 8.47,
+            "lines": 93,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "videoserver": {
+          "facts.json": {
+            "size_kb": 562.44,
+            "lines": 21361,
+            "start_time": "2025-09-17T14:12:37",
+            "end_time": null
+          },
+          "logs\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\error.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 9.84,
+            "lines": 91,
+            "start_time": "Jun 18 13:52:36",
+            "end_time": "Sep 17 14:12:40"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 5.44,
+            "lines": 112,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 109.54,
+            "lines": 843,
+            "start_time": "2025-09-17 13:18:57",
+            "end_time": "2025-09-17 13:19:15"
+          },
+          "logs\\log\\daemon.log": {
+            "size_kb": 59.85,
+            "lines": 519,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Sep 17 14:12:40"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 47.57,
+            "lines": 480,
+            "start_time": "Jun 18 13:54:02",
+            "end_time": "Sep 17 13:43:06"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 291.82,
+            "lines": 2466,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Sep 17 14:12:40"
+          },
+          "logs\\log\\user.log": {
+            "size_kb": 0.8,
+            "lines": 9,
+            "start_time": "Sep 17 13:19:15",
+            "end_time": "Sep 17 13:19:15"
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 3.77,
+            "lines": 49,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 19585.51,
+            "lines": 80764,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.24,
+            "lines": 2,
+            "start_time": "2025-09-17 13:19:01",
+            "end_time": "2025-09-17 13:19:01"
+          },
+          "logs\\log\\zm\\web_php.log": {
+            "size_kb": 0.15,
+            "lines": 1,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmc_m1.log": {
+            "size_kb": 184.17,
+            "lines": 1442,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmcamtool.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmdc.log": {
+            "size_kb": 35.92,
+            "lines": 369,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_1.log": {
+            "size_kb": 0.18,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_2.log": {
+            "size_kb": 0.18,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmpkg.log": {
+            "size_kb": 0.41,
+            "lines": 5,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmstats.log": {
+            "size_kb": 0.24,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmupdate.log": {
+            "size_kb": 0.15,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmwatch.log": {
+            "size_kb": 11.41,
+            "lines": 71,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 506.57,
+            "lines": 18837,
+            "start_time": "2025-09-17T14:14:14",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 26943.62,
+            "lines": 27625,
+            "start_time": "2025-09-17T13:18:57.051",
+            "end_time": "2025-09-17T14:14:13.719"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 26275.16,
+            "lines": 411376,
+            "start_time": null,
+            "end_time": "Sep 17 14:14:11"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          },
+          "logs\\alerts\\2025\\Sep\\ossec-alerts-17.json": {
+            "size_kb": 26943.62,
+            "lines": 27625,
+            "start_time": "2025-09-17T13:18:57.051",
+            "end_time": "2025-09-17T14:14:13.719"
+          },
+          "logs\\alerts\\2025\\Sep\\ossec-alerts-17.log": {
+            "size_kb": 26275.16,
+            "lines": 411376,
+            "start_time": null,
+            "end_time": "Sep 17 14:14:11"
+          }
+        }
+      }
+    },
+    "scenario_1_racecondition_pam": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_1_racecondition_pam",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1192.88,
+            "lines": 44307,
+            "start_time": "2025-12-06T14:23:20",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 29.53,
+            "lines": 53,
+            "start_time": "2025-12-06T14:36:18.475198",
+            "end_time": "2025-12-06T15:29:08.255355"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 13.16,
+            "lines": 125,
+            "start_time": "2025-12-06 14:36:03",
+            "end_time": "2025-12-06 15:29:38"
+          },
+          "logs\\output.log": {
+            "size_kb": 93.64,
+            "lines": 2012,
+            "start_time": "2025-12-06 14:36:18",
+            "end_time": "2025-12-06 15:29:38"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.8,
+            "lines": 544,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 27.46,
+            "lines": 200,
+            "start_time": "2025-12-06T14:22:06.607077",
+            "end_time": "2025-12-06T15:40:38.155330"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 34.68,
+            "lines": 581,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 462.33,
+            "lines": 3569,
+            "start_time": "2025-05-23 06:09:12",
+            "end_time": "2025-12-06 14:24:13"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 4.47,
+            "lines": 62,
+            "start_time": "2025-12-06 14:24:04",
+            "end_time": "2025-12-06 14:24:10"
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.31,
+            "lines": 38,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 58.15,
+            "lines": 567,
+            "start_time": "2025-12-06T14:22:06.604191",
+            "end_time": "2025-12-06T14:22:07.173600"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 194.8,
+            "lines": 1619,
+            "start_time": "2025-12-06T14:22:06.603685",
+            "end_time": "2025-12-06T15:40:37.926155"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.2,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.27,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.45,
+            "lines": 5,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 2.76,
+            "lines": 71,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 3.62,
+            "lines": 41,
+            "start_time": "2025-05-19 14:40:35.420805",
+            "end_time": "2025-12-06 14:22:06.196851"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 4.76,
+            "lines": 53,
+            "start_time": "2025-05-19 14:40:35.430781",
+            "end_time": "2025-12-06 14:22:06.241875"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "corpdns": {
+          "facts.json": {
+            "size_kb": 543.83,
+            "lines": 20315,
+            "start_time": "2025-12-06T15:40:10",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 33,
+            "start_time": "Sep 17 11:17:01",
+            "end_time": "Dec  6 15:40:12"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 8.48,
+            "lines": 132,
+            "start_time": "2025-12-06 14:20:50",
+            "end_time": "2025-12-06 14:20:50"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 118.46,
+            "lines": 914,
+            "start_time": "2025-12-06 14:20:46",
+            "end_time": "2025-12-06 14:21:17"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.2,
+            "lines": 588,
+            "start_time": "Dec  6 14:20:52",
+            "end_time": "Dec  6 14:31:34"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 955.09,
+            "lines": 11802,
+            "start_time": "2025-09-17T11:16:32.091",
+            "end_time": "Dec  6 15:40:12"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 3787.43,
+            "lines": 15554,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 14557.31,
+            "lines": 25495,
+            "start_time": "2025-09-17T11:16:34.804548",
+            "end_time": "2025-12-06T15:40:12.628505"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 2287.81,
+            "lines": 29309,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 1.68,
+            "lines": 20,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 580.95,
+            "lines": 21427,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 34,
+            "start_time": "Sep 17 13:08:34",
+            "end_time": "Dec  6 15:33:42"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 12.64,
+            "lines": 180,
+            "start_time": null,
+            "end_time": "2025-12-06 14:21:22"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.22,
+            "lines": 1311,
+            "start_time": "2025-12-06 14:21:08",
+            "end_time": "2025-12-06 14:22:18"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 93.91,
+            "lines": 738,
+            "start_time": "Dec  6 14:21:23",
+            "end_time": "Dec  6 15:32:33"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.51,
+            "lines": 555,
+            "start_time": "Dec  6 14:22:17",
+            "end_time": "Dec  6 14:22:18"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 345.88,
+            "lines": 3437,
+            "start_time": "2025-09-17T13:07:41.754",
+            "end_time": "Dec  6 15:33:41"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 6182.16,
+            "lines": 25655,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.36,
+            "lines": 57,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 15926.72,
+            "lines": 23430,
+            "start_time": "2025-09-17T13:13:45.955300",
+            "end_time": "2025-12-06T15:32:33.089550"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 238.01,
+            "lines": 1154,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 2291.7,
+            "lines": 29233,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 9.13,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "videoserver": {
+          "facts.json": {
+            "size_kb": 562.56,
+            "lines": 21367,
+            "start_time": "2025-12-06T15:39:49",
+            "end_time": null
+          },
+          "logs\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\accesss.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\error.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 12.99,
+            "lines": 124,
+            "start_time": "Jun 18 13:52:36",
+            "end_time": "Dec  6 15:39:52"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 5.73,
+            "lines": 115,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 109.54,
+            "lines": 843,
+            "start_time": "2025-12-06 14:22:35",
+            "end_time": "2025-12-06 14:23:00"
+          },
+          "logs\\log\\daemon.log": {
+            "size_kb": 66.67,
+            "lines": 600,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Dec  6 15:39:52"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 47.16,
+            "lines": 478,
+            "start_time": "Jun 18 13:54:02",
+            "end_time": "Dec  6 14:44:35"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 377.62,
+            "lines": 3176,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Dec  6 15:39:52"
+          },
+          "logs\\log\\user.log": {
+            "size_kb": 0.8,
+            "lines": 9,
+            "start_time": "Dec  6 14:23:00",
+            "end_time": "Dec  6 14:23:00"
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 7.7,
+            "lines": 102,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 18409.85,
+            "lines": 74910,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.24,
+            "lines": 2,
+            "start_time": "2025-12-06 14:22:38",
+            "end_time": "2025-12-06 14:22:38"
+          },
+          "logs\\log\\zm\\web_php.log": {
+            "size_kb": 0.31,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmc_m1.log": {
+            "size_kb": 263.21,
+            "lines": 2058,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmcamtool.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmdc.log": {
+            "size_kb": 49.48,
+            "lines": 509,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_1.log": {
+            "size_kb": 0.18,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_2.log": {
+            "size_kb": 0.18,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmpkg.log": {
+            "size_kb": 0.41,
+            "lines": 5,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmstats.log": {
+            "size_kb": 0.24,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmupdate.log": {
+            "size_kb": 0.15,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmwatch.log": {
+            "size_kb": 16.0,
+            "lines": 99,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 506.79,
+            "lines": 18843,
+            "start_time": "2025-12-06T15:41:02",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 13143.1,
+            "lines": 13616,
+            "start_time": "2025-12-06T14:22:10.712",
+            "end_time": "2025-12-06T15:40:46.714"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 10602.05,
+            "lines": 130539,
+            "start_time": null,
+            "end_time": "Dec 06 15:40:47"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-06.json": {
+            "size_kb": 13143.1,
+            "lines": 13616,
+            "start_time": "2025-12-06T14:22:10.712",
+            "end_time": "2025-12-06T15:40:46.714"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-06.log": {
+            "size_kb": 10602.05,
+            "lines": 130539,
+            "start_time": null,
+            "end_time": "Dec 06 15:40:47"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          }
+        }
+      }
+    },
+    "scenario_2_rootkit": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_2_rootkit\\scenario_2_rootkit",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1193.0,
+            "lines": 44300,
+            "start_time": "2025-10-01T10:02:37",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 23.95,
+            "lines": 43,
+            "start_time": "2025-10-01T11:33:01.085449",
+            "end_time": "2025-10-01T11:45:03.093818"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 7.1,
+            "lines": 77,
+            "start_time": "2025-10-01 11:32:46",
+            "end_time": "2025-10-01 11:45:33"
+          },
+          "logs\\output.log": {
+            "size_kb": 550.21,
+            "lines": 12381,
+            "start_time": "2025-10-01 11:33:01",
+            "end_time": "2025-10-01 11:45:33"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.8,
+            "lines": 544,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 17.29,
+            "lines": 133,
+            "start_time": "2025-10-01T11:19:59.098309",
+            "end_time": "2025-10-01T12:10:24.337703"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 30.59,
+            "lines": 487,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 462.33,
+            "lines": 3569,
+            "start_time": "2025-05-23 06:09:12",
+            "end_time": "2025-10-01 11:21:50"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.31,
+            "lines": 38,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.92,
+            "lines": 564,
+            "start_time": "2025-10-01T11:19:59.094784",
+            "end_time": "2025-10-01T11:19:59.619236"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 184.27,
+            "lines": 1536,
+            "start_time": "2025-10-01T11:19:59.093880",
+            "end_time": "2025-10-01T12:10:24.119760"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.27,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 3.62,
+            "lines": 41,
+            "start_time": "2025-05-19 14:40:35.420805",
+            "end_time": "2025-10-01 11:19:58.707131"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 4.76,
+            "lines": 53,
+            "start_time": "2025-05-19 14:40:35.430781",
+            "end_time": "2025-10-01 11:19:58.721751"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "corpdns": {
+          "facts.json": {
+            "size_kb": 544.9,
+            "lines": 20344,
+            "start_time": "2025-10-01T10:38:00",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.24,
+            "lines": 30,
+            "start_time": "Sep 17 11:17:01",
+            "end_time": "Oct  1 12:04:03"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 8.09,
+            "lines": 128,
+            "start_time": "2025-10-01 11:15:13",
+            "end_time": "2025-10-01 11:15:13"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 118.45,
+            "lines": 914,
+            "start_time": "2025-10-01 11:15:04",
+            "end_time": "2025-10-01 11:15:41"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.28,
+            "lines": 590,
+            "start_time": "Oct  1 11:15:14",
+            "end_time": "Oct  1 11:26:56"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 135.38,
+            "lines": 1332,
+            "start_time": "2025-09-17T11:16:32.091",
+            "end_time": "Oct  1 12:04:02"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 4019.77,
+            "lines": 16522,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 2346.12,
+            "lines": 1074,
+            "start_time": "2025-09-17T11:16:34.804548",
+            "end_time": "2025-10-01T12:04:03.717955"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1450.96,
+            "lines": 18644,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 1.68,
+            "lines": 20,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 583.05,
+            "lines": 21488,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 34,
+            "start_time": "Sep 17 13:08:34",
+            "end_time": "Oct  1 12:04:02"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 13.54,
+            "lines": 194,
+            "start_time": null,
+            "end_time": "2025-10-01 11:15:39"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.06,
+            "lines": 1310,
+            "start_time": "2025-10-01 11:15:35",
+            "end_time": "2025-10-01 11:16:51"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 78.95,
+            "lines": 676,
+            "start_time": "Oct  1 11:15:40",
+            "end_time": "Oct  1 12:03:32"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.51,
+            "lines": 555,
+            "start_time": "Oct  1 11:16:49",
+            "end_time": "Oct  1 11:16:51"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 326.16,
+            "lines": 3313,
+            "start_time": "2025-09-17T13:07:41.754",
+            "end_time": "Oct  1 12:04:02"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 6361.85,
+            "lines": 26361,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.36,
+            "lines": 57,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 5083.32,
+            "lines": 6835,
+            "start_time": "2025-09-17T13:13:45.955300",
+            "end_time": "2025-10-01T12:03:32.127173"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 9.19,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1676.42,
+            "lines": 21445,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 9.12,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "videoserver": {
+          "facts.json": {
+            "size_kb": 562.49,
+            "lines": 21364,
+            "start_time": "2025-10-01T10:45:01",
+            "end_time": null
+          },
+          "logs\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\error.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 14.58,
+            "lines": 135,
+            "start_time": "Jun 18 13:52:36",
+            "end_time": "Oct  1 12:09:42"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 5.44,
+            "lines": 112,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 109.54,
+            "lines": 843,
+            "start_time": "2025-10-01 11:18:05",
+            "end_time": "2025-10-01 11:18:23"
+          },
+          "logs\\log\\daemon.log": {
+            "size_kb": 65.12,
+            "lines": 581,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Oct  1 12:09:41"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 46.73,
+            "lines": 472,
+            "start_time": "Jun 18 13:54:02",
+            "end_time": "Oct  1 11:18:09"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 287.75,
+            "lines": 2458,
+            "start_time": "2025-06-18T13:51:38.106",
+            "end_time": "Oct  1 12:09:41"
+          },
+          "logs\\log\\user.log": {
+            "size_kb": 0.8,
+            "lines": 9,
+            "start_time": "Oct  1 11:18:23",
+            "end_time": "Oct  1 11:18:23"
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.35,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 6110.29,
+            "lines": 25436,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.24,
+            "lines": 2,
+            "start_time": "2025-10-01 11:18:08",
+            "end_time": "2025-10-01 11:18:08"
+          },
+          "logs\\log\\zm\\zmc_m1.log": {
+            "size_kb": 174.47,
+            "lines": 1372,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmcamtool.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmdc.log": {
+            "size_kb": 37.04,
+            "lines": 378,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_1.log": {
+            "size_kb": 0.35,
+            "lines": 4,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmfilter_2.log": {
+            "size_kb": 0.35,
+            "lines": 4,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmpkg.log": {
+            "size_kb": 0.82,
+            "lines": 10,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmstats.log": {
+            "size_kb": 0.48,
+            "lines": 6,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmupdate.log": {
+            "size_kb": 0.15,
+            "lines": 2,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\zm\\zmwatch.log": {
+            "size_kb": 11.03,
+            "lines": 70,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 506.62,
+            "lines": 18840,
+            "start_time": "2025-10-01T10:46:19",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 1270.46,
+            "lines": 744,
+            "start_time": "2025-10-01T11:17:53.987",
+            "end_time": "2025-10-01T12:10:38.754"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 1777.72,
+            "lines": 14027,
+            "start_time": null,
+            "end_time": "Oct 01 12:10:37"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          },
+          "logs\\alerts\\2025\\Oct\\ossec-alerts-01.json": {
+            "size_kb": 1270.46,
+            "lines": 744,
+            "start_time": "2025-10-01T11:17:53.987",
+            "end_time": "2025-10-01T12:10:38.754"
+          },
+          "logs\\alerts\\2025\\Oct\\ossec-alerts-01.log": {
+            "size_kb": 1777.72,
+            "lines": 14027,
+            "start_time": null,
+            "end_time": "Oct 01 12:10:37"
+          }
+        }
+      }
+    },
+    "scenario_3_ssh_apt": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_3_ssh_apt\\scenario_3_ssh_apt",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1149.32,
+            "lines": 42626,
+            "start_time": "2025-12-12T09:24:29",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 33.52,
+            "lines": 55,
+            "start_time": "2025-12-12T10:28:22.693190",
+            "end_time": "2025-12-12T10:49:13.762295"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 10.55,
+            "lines": 132,
+            "start_time": "2025-12-12 10:28:07",
+            "end_time": "2025-12-12 10:49:44"
+          },
+          "logs\\output.log": {
+            "size_kb": 377.32,
+            "lines": 4932,
+            "start_time": "2025-12-12 10:28:28",
+            "end_time": "2025-12-12 10:49:43"
+          },
+          "logs\\.msf4\\logs\\framework.log": {
+            "size_kb": 1.13,
+            "lines": 11,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\.msf4\\logs\\production.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\.msf4\\store\\modules_metadata.json": {
+            "size_kb": 9446.16,
+            "lines": 286272,
+            "start_time": "2007-08-15 00:00:00",
+            "end_time": "2025-12-09 06:06:06"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.71,
+            "lines": 543,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 17.49,
+            "lines": 137,
+            "start_time": "2025-12-10T13:43:56.227741",
+            "end_time": "2025-12-12T11:22:03.152702"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 7.88,
+            "lines": 126,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 117.88,
+            "lines": 910,
+            "start_time": "2025-12-12 10:16:01",
+            "end_time": "2025-12-12 10:16:32"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.48,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 58.28,
+            "lines": 570,
+            "start_time": "2025-12-10T13:44:07.519010",
+            "end_time": "2025-12-12T10:21:08.939680"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 186.71,
+            "lines": 1577,
+            "start_time": "2025-12-10T13:43:21.585726",
+            "end_time": "2025-12-12T11:22:02.929980"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.1,
+            "lines": 1,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.41,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 0.96,
+            "lines": 11,
+            "start_time": "2025-12-10 13:44:07.562511",
+            "end_time": "2025-12-12 10:16:08.891827"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 1.25,
+            "lines": 14,
+            "start_time": "2025-12-10 13:44:07.581105",
+            "end_time": "2025-12-12 10:16:08.925916"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "corpdns": {
+          "facts.json": {
+            "size_kb": 544.85,
+            "lines": 20350,
+            "start_time": "2025-12-12T10:59:29",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 33,
+            "start_time": "Sep 17 11:17:01",
+            "end_time": "Dec 12 10:59:31"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 8.49,
+            "lines": 132,
+            "start_time": "2025-12-12 10:14:07",
+            "end_time": "2025-12-12 10:14:07"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 118.46,
+            "lines": 914,
+            "start_time": "2025-12-12 10:14:03",
+            "end_time": "2025-12-12 10:14:56"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.34,
+            "lines": 589,
+            "start_time": "Dec 12 10:14:09",
+            "end_time": "Dec 12 10:26:39"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 135.9,
+            "lines": 1332,
+            "start_time": "2025-09-17T11:16:32.091",
+            "end_time": "Dec 12 10:59:31"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 4102.55,
+            "lines": 16861,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 2167.71,
+            "lines": 979,
+            "start_time": "2025-09-17T11:16:34.804548",
+            "end_time": "2025-12-12T10:59:31.210135"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1370.44,
+            "lines": 17615,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 1.69,
+            "lines": 20,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 582.91,
+            "lines": 21494,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.9,
+            "lines": 37,
+            "start_time": "Sep 17 13:08:34",
+            "end_time": "Dec 12 10:59:31"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 12.64,
+            "lines": 180,
+            "start_time": null,
+            "end_time": "2025-12-12 10:14:30"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.31,
+            "lines": 1312,
+            "start_time": "2025-12-12 10:14:21",
+            "end_time": "2025-12-12 10:15:27"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 62.7,
+            "lines": 611,
+            "start_time": "Dec 12 10:14:31",
+            "end_time": "Dec 12 10:58:45"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.51,
+            "lines": 555,
+            "start_time": "Dec 12 10:15:25",
+            "end_time": "Dec 12 10:15:27"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 1043.14,
+            "lines": 11137,
+            "start_time": "2025-09-17T13:07:41.754",
+            "end_time": "Dec 12 10:59:31"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 6492.25,
+            "lines": 26921,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.14,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 6323.78,
+            "lines": 8469,
+            "start_time": "2025-09-17T13:13:45.955300",
+            "end_time": "2025-12-12T10:58:45.931986"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 16.49,
+            "lines": 89,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1455.6,
+            "lines": 18586,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 9.16,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "linuxshare": {
+          "facts.json": {
+            "size_kb": 421.13,
+            "lines": 15632,
+            "start_time": "2025-12-12T11:21:29",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 11.58,
+            "lines": 100,
+            "start_time": "2025-12-11T12:40:01.359381",
+            "end_time": "2025-12-12T11:21:33.432023"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 6.49,
+            "lines": 132,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 115.55,
+            "lines": 881,
+            "start_time": "2025-12-12 10:15:09",
+            "end_time": "2025-12-12 10:15:49"
+          },
+          "logs\\log\\cron.log": {
+            "size_kb": 19.57,
+            "lines": 145,
+            "start_time": "2025-12-11T12:39:18.319830",
+            "end_time": "2025-12-12T11:20:01.983459"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.64,
+            "lines": 11,
+            "start_time": "2025-12-12 10:41:02",
+            "end_time": "2025-12-12 10:41:03"
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\healthcheckd.log": {
+            "size_kb": 0.29,
+            "lines": 7,
+            "start_time": "2025-12-12 10:20:01",
+            "end_time": "2025-12-12 11:20:02"
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 54.61,
+            "lines": 463,
+            "start_time": "2025-12-11T12:41:43.173716",
+            "end_time": "2025-12-12T10:15:36.723617"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 143.66,
+            "lines": 1206,
+            "start_time": "2025-12-11T12:39:18.319830",
+            "end_time": "2025-12-12T11:21:33.276170"
+          },
+          "logs\\log\\user.log": {
+            "size_kb": 1.51,
+            "lines": 15,
+            "start_time": "2025-12-12T10:15:49.701885",
+            "end_time": "2025-12-12T11:20:02.024280"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.15,
+            "lines": 5,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.81,
+            "lines": 28,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 15249.06,
+            "lines": 58445,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.24,
+            "lines": 2,
+            "start_time": "2025-12-12 10:15:36",
+            "end_time": "2025-12-12 10:15:36"
+          }
+        },
+        "reposerver": {
+          "facts.json": {
+            "size_kb": 1098.87,
+            "lines": 40764,
+            "start_time": "2025-12-12T11:21:01",
+            "end_time": null
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 43.78,
+            "lines": 572,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.5,
+            "lines": 4,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 14.92,
+            "lines": 144,
+            "start_time": "Dec 11 13:01:09",
+            "end_time": "Dec 12 11:21:05"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 6.46,
+            "lines": 112,
+            "start_time": "2025-12-12 10:15:32",
+            "end_time": "2025-12-12 10:15:32"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 119.23,
+            "lines": 917,
+            "start_time": "2025-12-12 10:15:18",
+            "end_time": "2025-12-12 10:16:24"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.49,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 55.04,
+            "lines": 578,
+            "start_time": "Dec 11 13:05:29",
+            "end_time": "Dec 12 10:29:13"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 189.43,
+            "lines": 1905,
+            "start_time": "Dec 11 13:00:27",
+            "end_time": "Dec 12 11:21:05"
+          },
+          "logs\\log\\vsftpd.log": {
+            "size_kb": 2.04,
+            "lines": 26,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 3.28,
+            "lines": 27,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.41,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 17315.82,
+            "lines": 65692,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 4.07,
+            "lines": 59,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\seat0-greeter.log": {
+            "size_kb": 7.79,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 0.83,
+            "lines": 14,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver-access.log": {
+            "size_kb": 19.11,
+            "lines": 75,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver-status.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver.log": {
+            "size_kb": 11.05,
+            "lines": 85,
+            "start_time": "2025-12-12T10:15:50.119",
+            "end_time": "2025-12-12T11:20:40.569"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 506.73,
+            "lines": 18846,
+            "start_time": "2025-12-12T11:22:50",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 828.83,
+            "lines": 544,
+            "start_time": "2025-12-12T10:16:03.193",
+            "end_time": "2025-12-12T11:21:56.842"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 1121.1,
+            "lines": 10371,
+            "start_time": null,
+            "end_time": "Dec 12 11:21:55"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-12.json": {
+            "size_kb": 828.83,
+            "lines": 544,
+            "start_time": "2025-12-12T10:16:03.193",
+            "end_time": "2025-12-12T11:21:56.842"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-12.log": {
+            "size_kb": 1121.1,
+            "lines": 10371,
+            "start_time": null,
+            "end_time": "Dec 12 11:21:55"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          }
+        }
+      }
+    },
+    "scenario_3_vnc_puppet": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_3_vnc_puppet\\scenario_3_vnc_puppet",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1149.31,
+            "lines": 42626,
+            "start_time": "2025-12-14T17:56:54",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 33.69,
+            "lines": 67,
+            "start_time": "2025-12-14T19:31:51.503798",
+            "end_time": "2025-12-14T19:52:41.885196"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 10.21,
+            "lines": 134,
+            "start_time": "2025-12-14 19:31:36",
+            "end_time": "2025-12-14 19:53:12"
+          },
+          "logs\\output.log": {
+            "size_kb": 362.36,
+            "lines": 4499,
+            "start_time": "2025-12-14 19:31:51",
+            "end_time": "2025-12-14 19:53:11"
+          },
+          "logs\\.msf4\\logs\\framework.log": {
+            "size_kb": 1.13,
+            "lines": 11,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\.msf4\\logs\\production.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\.msf4\\store\\modules_metadata.json": {
+            "size_kb": 9446.16,
+            "lines": 286272,
+            "start_time": "2007-08-15 00:00:00",
+            "end_time": "2025-12-09 06:06:06"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.71,
+            "lines": 543,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 17.13,
+            "lines": 136,
+            "start_time": "2025-12-10T13:43:56.227741",
+            "end_time": "2025-12-14T20:19:56.771022"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 7.88,
+            "lines": 126,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 117.77,
+            "lines": 909,
+            "start_time": "2025-12-14 19:17:49",
+            "end_time": "2025-12-14 19:18:15"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.48,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 58.21,
+            "lines": 569,
+            "start_time": "2025-12-10T13:44:07.519010",
+            "end_time": "2025-12-14T19:22:56.204816"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 205.58,
+            "lines": 1704,
+            "start_time": "2025-12-10T13:43:21.585726",
+            "end_time": "2025-12-14T20:19:56.510122"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.1,
+            "lines": 1,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.41,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 0.96,
+            "lines": 11,
+            "start_time": "2025-12-10 13:44:07.562511",
+            "end_time": "2025-12-14 19:17:56.185381"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 1.25,
+            "lines": 14,
+            "start_time": "2025-12-10 13:44:07.581105",
+            "end_time": "2025-12-14 19:17:56.245128"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "corpdns": {
+          "facts.json": {
+            "size_kb": 544.84,
+            "lines": 20350,
+            "start_time": "2025-12-14T18:16:59",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 2.91,
+            "lines": 27,
+            "start_time": "Sep 17 11:17:01",
+            "end_time": "Dec 14 20:04:34"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 8.49,
+            "lines": 132,
+            "start_time": "2025-12-14 19:16:26",
+            "end_time": "2025-12-14 19:16:26"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 118.46,
+            "lines": 914,
+            "start_time": "2025-12-14 19:16:21",
+            "end_time": "2025-12-14 19:16:56"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 57.06,
+            "lines": 586,
+            "start_time": "Dec 14 19:16:28",
+            "end_time": "Dec 14 19:26:50"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 130.83,
+            "lines": 1282,
+            "start_time": "2025-09-17T11:16:32.091",
+            "end_time": "Dec 14 20:04:33"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 3569.46,
+            "lines": 14690,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 2230.15,
+            "lines": 910,
+            "start_time": "2025-09-17T11:16:34.804548",
+            "end_time": "2025-12-14T20:04:35.198413"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1430.52,
+            "lines": 18429,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 1.69,
+            "lines": 20,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 580.99,
+            "lines": 21430,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.57,
+            "lines": 34,
+            "start_time": "Sep 17 13:08:34",
+            "end_time": "Dec 14 20:04:34"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 13.54,
+            "lines": 194,
+            "start_time": null,
+            "end_time": "2025-12-14 19:16:48"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.06,
+            "lines": 1310,
+            "start_time": "2025-12-14 19:16:39",
+            "end_time": "2025-12-14 19:18:17"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 55.79,
+            "lines": 585,
+            "start_time": "Dec 14 19:16:50",
+            "end_time": "Dec 14 20:03:55"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.51,
+            "lines": 555,
+            "start_time": "Dec 14 19:18:15",
+            "end_time": "Dec 14 19:18:17"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 1013.74,
+            "lines": 10852,
+            "start_time": "2025-09-17T13:07:41.754",
+            "end_time": "Dec 14 20:04:34"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 6157.52,
+            "lines": 25531,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.36,
+            "lines": 57,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 6294.59,
+            "lines": 8242,
+            "start_time": "2025-09-17T13:13:45.955300",
+            "end_time": "2025-12-14T20:03:55.296266"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 14.37,
+            "lines": 80,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 1526.25,
+            "lines": 19488,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 9.16,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "linuxshare": {
+          "facts.json": {
+            "size_kb": 421.07,
+            "lines": 15632,
+            "start_time": "2025-12-14T18:20:56",
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 7.24,
+            "lines": 63,
+            "start_time": "2025-12-11T12:40:01.359381",
+            "end_time": "2025-12-14T20:19:26.040965"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 7.71,
+            "lines": 143,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 115.55,
+            "lines": 881,
+            "start_time": "2025-12-14 19:17:24",
+            "end_time": "2025-12-14 19:18:40"
+          },
+          "logs\\log\\cron.log": {
+            "size_kb": 15.94,
+            "lines": 118,
+            "start_time": "2025-12-11T12:39:18.319830",
+            "end_time": "2025-12-14T20:17:01.859258"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\healthcheckd.log": {
+            "size_kb": 0.25,
+            "lines": 6,
+            "start_time": "2025-12-14 19:20:01",
+            "end_time": "2025-12-14 20:10:01"
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 54.64,
+            "lines": 463,
+            "start_time": "2025-12-11T12:41:43.173716",
+            "end_time": "2025-12-14T19:18:25.602574"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 134.71,
+            "lines": 1126,
+            "start_time": "2025-12-11T12:39:18.319830",
+            "end_time": "2025-12-14T20:19:25.762928"
+          },
+          "logs\\log\\user.log": {
+            "size_kb": 1.43,
+            "lines": 14,
+            "start_time": "2025-12-14T19:18:40.089382",
+            "end_time": "2025-12-14T20:10:01.638046"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 4133.59,
+            "lines": 17340,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.24,
+            "lines": 2,
+            "start_time": "2025-12-14 19:18:25",
+            "end_time": "2025-12-14 19:18:25"
+          }
+        },
+        "reposerver": {
+          "facts.json": {
+            "size_kb": 1097.24,
+            "lines": 40708,
+            "start_time": "2025-12-14T18:20:14",
+            "end_time": null
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 29.5,
+            "lines": 403,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.5,
+            "lines": 4,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 5.48,
+            "lines": 53,
+            "start_time": "Dec 11 13:01:09",
+            "end_time": "Dec 14 20:19:03"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 6.46,
+            "lines": 112,
+            "start_time": "2025-12-14 19:18:22",
+            "end_time": "2025-12-14 19:18:22"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 119.23,
+            "lines": 917,
+            "start_time": "2025-12-14 19:17:29",
+            "end_time": "2025-12-14 19:19:14"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.49,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 54.52,
+            "lines": 574,
+            "start_time": "Dec 11 13:05:29",
+            "end_time": "Dec 14 19:28:57"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 179.52,
+            "lines": 1792,
+            "start_time": "Dec 11 13:00:27",
+            "end_time": "Dec 14 20:19:02"
+          },
+          "logs\\log\\vsftpd.log": {
+            "size_kb": 1.89,
+            "lines": 24,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 1.57,
+            "lines": 13,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.41,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 14548.59,
+            "lines": 54571,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 4.13,
+            "lines": 60,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\seat0-greeter.log": {
+            "size_kb": 6.82,
+            "lines": 88,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 0.83,
+            "lines": 14,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver-access.log": {
+            "size_kb": 17.84,
+            "lines": 70,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver-status.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\puppetlabs\\puppetserver\\puppetserver.log": {
+            "size_kb": 27.38,
+            "lines": 264,
+            "start_time": "2025-12-14T19:18:40.185",
+            "end_time": "2025-12-14T20:18:33.812"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 506.88,
+            "lines": 18846,
+            "start_time": "2025-12-14T18:21:48",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 809.12,
+            "lines": 525,
+            "start_time": "2025-12-14T19:17:24.658",
+            "end_time": "2025-12-14T20:19:48.993"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 1095.66,
+            "lines": 9911,
+            "start_time": null,
+            "end_time": "Dec 14 20:19:47"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-14.json": {
+            "size_kb": 809.12,
+            "lines": 525,
+            "start_time": "2025-12-14T19:17:24.658",
+            "end_time": "2025-12-14T20:19:48.993"
+          },
+          "logs\\alerts\\2025\\Dec\\ossec-alerts-14.log": {
+            "size_kb": 1095.66,
+            "lines": 9911,
+            "start_time": null,
+            "end_time": "Dec 14 20:19:47"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          }
+        }
+      }
+    },
+    "scenario_7": {
+      "path": "C:\\Users\\my computer & laptop\\Downloads\\CAM LDS DATASET\\scenario_7 (1)\\scenario_7",
+      "hosts": {
+        "attacker": {
+          "facts.json": {
+            "size_kb": 1154.69,
+            "lines": 42855,
+            "start_time": "2026-01-21T09:58:33",
+            "end_time": null
+          },
+          "logs\\attackmate.json": {
+            "size_kb": 13.94,
+            "lines": 26,
+            "start_time": "2026-01-21T10:10:08.725780",
+            "end_time": "2026-01-21T10:45:55.222690"
+          },
+          "logs\\attackmate.log": {
+            "size_kb": 5.79,
+            "lines": 49,
+            "start_time": "2026-01-21 10:09:53",
+            "end_time": "2026-01-21 10:46:25"
+          },
+          "logs\\output.log": {
+            "size_kb": 16.16,
+            "lines": 373,
+            "start_time": "2026-01-21 10:10:12",
+            "end_time": "2026-01-21 10:46:25"
+          },
+          "logs\\log\\Xorg.0.log": {
+            "size_kb": 45.71,
+            "lines": 543,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apport.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 22.51,
+            "lines": 171,
+            "start_time": "2025-12-10T13:43:56.227741",
+            "end_time": "2026-01-21T11:02:32.287587"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 8.86,
+            "lines": 136,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 117.77,
+            "lines": 909,
+            "start_time": "2026-01-21 09:53:56",
+            "end_time": "2026-01-21 09:54:34"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 3.26,
+            "lines": 48,
+            "start_time": "2026-01-21 09:59:26",
+            "end_time": "2026-01-21 09:59:33"
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\gpu-manager.log": {
+            "size_kb": 1.48,
+            "lines": 41,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 58.68,
+            "lines": 572,
+            "start_time": "2025-12-10T13:44:07.519010",
+            "end_time": "2026-01-21T09:59:31.866177"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 238.37,
+            "lines": 1901,
+            "start_time": "2025-12-10T13:43:21.585726",
+            "end_time": "2026-01-21T11:02:32.079588"
+          },
+          "logs\\log\\x11vnc.log": {
+            "size_kb": 8.22,
+            "lines": 146,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\error.log": {
+            "size_kb": 0.41,
+            "lines": 3,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apache2\\other_vhosts_access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.51,
+            "lines": 6,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 2.51,
+            "lines": 60,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\lightdm.log": {
+            "size_kb": 3.79,
+            "lines": 54,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\lightdm\\x-0.log": {
+            "size_kb": 3.13,
+            "lines": 52,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\rustdesk\\relayserver.log": {
+            "size_kb": 0.96,
+            "lines": 11,
+            "start_time": "2025-12-10 13:44:07.562511",
+            "end_time": "2026-01-21 09:54:04.430622"
+          },
+          "logs\\log\\rustdesk\\signalserver.log": {
+            "size_kb": 1.34,
+            "lines": 15,
+            "start_time": "2025-12-10 13:44:07.581105",
+            "end_time": "2026-01-21 09:54:04.546432"
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "inetfw": {
+          "facts.json": {
+            "size_kb": 583.8,
+            "lines": 21529,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\alternatives.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\auth.log": {
+            "size_kb": 3.9,
+            "lines": 37,
+            "start_time": "Jan 19 12:59:39",
+            "end_time": "Jan 21 10:56:04"
+          },
+          "logs\\log\\cloud-init-output.log": {
+            "size_kb": 10.45,
+            "lines": 157,
+            "start_time": null,
+            "end_time": "2026-01-21 09:51:21"
+          },
+          "logs\\log\\cloud-init.log": {
+            "size_kb": 160.22,
+            "lines": 1311,
+            "start_time": "2026-01-21 09:51:17",
+            "end_time": "2026-01-21 09:52:12"
+          },
+          "logs\\log\\dpkg.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\fontconfig.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\kern.log": {
+            "size_kb": 55.37,
+            "lines": 581,
+            "start_time": "Jan 21 09:51:22",
+            "end_time": "Jan 21 10:55:05"
+          },
+          "logs\\log\\shorewall-init.log": {
+            "size_kb": 34.67,
+            "lines": 557,
+            "start_time": "Jan 21 09:52:10",
+            "end_time": "Jan 21 09:52:12"
+          },
+          "logs\\log\\syslog": {
+            "size_kb": 261.44,
+            "lines": 2773,
+            "start_time": "2026-01-19T12:58:47.895",
+            "end_time": "Jan 21 10:56:04"
+          },
+          "logs\\log\\apt\\history.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\apt\\term.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\audit\\audit.log": {
+            "size_kb": 5188.14,
+            "lines": 21363,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\access.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\squid\\cache.log": {
+            "size_kb": 3.36,
+            "lines": 57,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\eve.json": {
+            "size_kb": 3843.29,
+            "lines": 3010,
+            "start_time": "2026-01-19T13:04:44.667066",
+            "end_time": "2026-01-21T10:55:05.752653"
+          },
+          "logs\\log\\suricata\\fast.log": {
+            "size_kb": 23.06,
+            "lines": 119,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\stats.log": {
+            "size_kb": 2098.89,
+            "lines": 26854,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\suricata\\suricata.log": {
+            "size_kb": 9.12,
+            "lines": 101,
+            "start_time": null,
+            "end_time": null
+          },
+          "logs\\log\\unattended-upgrades\\unattended-upgrades-shutdown.log": {
+            "size_kb": 0.0,
+            "lines": 0,
+            "start_time": null,
+            "end_time": null
+          }
+        },
+        "wazuh": {
+          "facts.json": {
+            "size_kb": 507.02,
+            "lines": 18861,
+            "start_time": "2026-01-21T11:03:00",
+            "end_time": null
+          },
+          "logs\\alerts\\alerts.json": {
+            "size_kb": 34.36,
+            "lines": 26,
+            "start_time": "2026-01-21T09:52:47.749",
+            "end_time": "2026-01-21T10:52:49.268"
+          },
+          "logs\\alerts\\alerts.log": {
+            "size_kb": 43.12,
+            "lines": 401,
+            "start_time": null,
+            "end_time": "2026-01-21 09:53:39"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.json": {
+            "size_kb": 1027.99,
+            "lines": 500,
+            "start_time": "2025-06-02T10:08:06.498",
+            "end_time": "2025-06-02T10:09:26.544"
+          },
+          "logs\\alerts\\2025\\Jun\\ossec-alerts-02.log": {
+            "size_kb": 1420.83,
+            "lines": 9097,
+            "start_time": "Jun 02 10:08:07",
+            "end_time": null
+          },
+          "logs\\alerts\\2026\\Jan\\ossec-alerts-21.json": {
+            "size_kb": 34.36,
+            "lines": 26,
+            "start_time": "2026-01-21T09:52:47.749",
+            "end_time": "2026-01-21T10:52:49.268"
+          },
+          "logs\\alerts\\2026\\Jan\\ossec-alerts-21.log": {
+            "size_kb": 43.12,
+            "lines": 401,
+            "start_time": null,
+            "end_time": "2026-01-21 09:53:39"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datasets and Large Binary Files (DO NOT commit raw large data to Git)
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.pcap
+*.pcapng
+*.parquet
+cicids2017_cleaned.csv
+CICIDS2017_eda_cleaned.csv
+
+# Saved Model Artifacts
+models/*.joblib
+models/*.pkl
+models/*.json
+
+# Logs & Temporary Files
+*.log
+scratch/
+.system_generated/
