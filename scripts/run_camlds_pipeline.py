@@ -2,7 +2,7 @@
 =============================================================================
 SENTRA: Complete CAM-LDS Pipeline Runner
 =============================================================================
-Runs Inventory, Ground Truth Extraction, Preprocessing, and EDA in one command.
+Runs Preprocessing, and EDA in one command.
 Usage:
     python scripts/run_camlds_pipeline.py
 =============================================================================

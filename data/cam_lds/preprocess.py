@@ -21,7 +21,11 @@ from .parsers import (
     parse_wazuh_alerts,
     parse_suricata_eve,
     parse_auth_log,
-    parse_syslog
+    parse_apache_log,
+    parse_audit_log,
+    parse_syslog,
+    parse_cron_log,
+    parse_netflow_log
 )
 from .inventory import find_scenario_root, TARGET_SCENARIOS, DEFAULT_CAM_LDS_PATH
 
@@ -37,6 +41,9 @@ def process_scenario(sc_name: str, sc_root: str, default_year: int = 2025) -> pd
     for host in sorted(hosts):
         host_dir = os.path.join(sc_root, host)
 
+        # -----------------------------------------------------------------
+        # STAGE 1: Structured JSON Telemetry (Wazuh & Suricata)
+        # -----------------------------------------------------------------
         # 1. Wazuh Alerts
         wazuh_alerts_file = os.path.join(host_dir, "logs", "alerts", "alerts.json")
         if os.path.exists(wazuh_alerts_file):
@@ -53,6 +60,9 @@ def process_scenario(sc_name: str, sc_root: str, default_year: int = 2025) -> pd
                 r["scenario"] = sc_name
             all_records.extend(s_recs)
 
+        # -----------------------------------------------------------------
+        # STAGE 2: Semi-Structured Logs (Auth & Apache Web)
+        # -----------------------------------------------------------------
         # 3. Host auth.log
         auth_log_file = os.path.join(host_dir, "logs", "log", "auth.log")
         if os.path.exists(auth_log_file):
@@ -60,6 +70,54 @@ def process_scenario(sc_name: str, sc_root: str, default_year: int = 2025) -> pd
             for r in a_recs:
                 r["scenario"] = sc_name
             all_records.extend(a_recs)
+
+        # 4. Apache Web Access & Error logs
+        apache_access = os.path.join(host_dir, "logs", "log", "apache2", "access.log")
+        apache_error = os.path.join(host_dir, "logs", "log", "apache2", "error.log")
+        for ap_file in [apache_access, apache_error]:
+            if os.path.exists(ap_file):
+                ap_recs = parse_apache_log(ap_file, host, default_year=default_year)
+                for r in ap_recs:
+                    r["scenario"] = sc_name
+                all_records.extend(ap_recs)
+
+        # -----------------------------------------------------------------
+        # STAGE 3: System, Scheduler & Network Telemetry
+        # -----------------------------------------------------------------
+        # 5. Linux auditd logs
+        audit_file = os.path.join(host_dir, "logs", "log", "audit", "audit.log")
+        if os.path.exists(audit_file):
+            aud_recs = parse_audit_log(audit_file, host)
+            for r in aud_recs:
+                r["scenario"] = sc_name
+            all_records.extend(aud_recs)
+
+        # 6. Syslog
+        syslog_file = os.path.join(host_dir, "logs", "log", "syslog")
+        if os.path.exists(syslog_file):
+            sys_recs = parse_syslog(syslog_file, host, default_year=default_year)
+            for r in sys_recs:
+                r["scenario"] = sc_name
+            all_records.extend(sys_recs)
+
+        # 7. Cron log
+        cron_file = os.path.join(host_dir, "logs", "log", "cron.log")
+        if os.path.exists(cron_file):
+            cron_recs = parse_cron_log(cron_file, host, default_year=default_year)
+            for r in cron_recs:
+                r["scenario"] = sc_name
+            all_records.extend(cron_recs)
+
+        # 8. Netflows
+        flow_dir = os.path.join(host_dir, "logs", "flows")
+        if os.path.exists(flow_dir):
+            for f_name in os.listdir(flow_dir):
+                if f_name.endswith((".csv", ".parquet")):
+                    fl_path = os.path.join(flow_dir, f_name)
+                    fl_recs = parse_netflow_log(fl_path, host)
+                    for r in fl_recs:
+                        r["scenario"] = sc_name
+                    all_records.extend(fl_recs)
 
     df_sc = pd.DataFrame(all_records)
     if df_sc.empty:

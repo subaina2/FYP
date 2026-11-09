@@ -1,6 +1,6 @@
 # SENTRA: CAM-LDS Dataset Inventory Report
 
-- **Scan Time (UTC):** 2026-10-20T20:44:19.414989+00:00
+- **Scan Time (UTC):** 2026-10-23T08:54:18.982863+00:00
 - **Total Files Audited:** 583
 - **Total Lines Counted:** 3,820,860
 
