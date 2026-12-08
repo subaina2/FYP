@@ -1,14 +1,84 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useTheme } from '../context/ThemeContext';
+import { useAuth } from '../context/AuthContext';
+import { getPendingActions, getAuditLog, decideAction } from '../services/api';
 import {
   IconApprovalsShield,
-  IconDocument
+  IconDocument,
+  IconCheck,
+  IconX
 } from '../components/common/Icons';
 
 export const ApprovalsPage = () => {
   const { theme, isDark } = useTheme();
-  // Empty data list per user request (no demo data)
-  const [decisions, setDecisions] = useState([]);
+  const { user } = useAuth();
+  const [pendingActions, setPendingActions] = useState([]);
+  const [auditLogs, setAuditLogs] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [feedback, setFeedback] = useState('');
+
+  const loadData = async () => {
+    try {
+      setLoading(true);
+      const [pending, logs] = await Promise.all([
+        getPendingActions(),
+        getAuditLog()
+      ]);
+      setPendingActions(pending);
+      setAuditLogs(logs);
+    } catch (err) {
+      console.error('Failed to load approvals data:', err);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadData();
+  }, []);
+
+  const handleDecision = async (incidentId, decision) => {
+    try {
+      await decideAction({
+        incidentId,
+        decision,
+        notes: `Decision recorded from Approvals Console.`,
+        analystName: user?.name || 'Security Analyst',
+        analystEmail: user?.email || 'analyst@sentra.ai'
+      });
+      setFeedback(`Incident ${incidentId} marked as ${decision}. Audit record updated.`);
+      setTimeout(() => setFeedback(''), 4000);
+      loadData();
+    } catch (err) {
+      alert('Error submitting decision: ' + (err.response?.data?.detail || err.message));
+    }
+  };
+
+  const exportAuditLog = () => {
+    if (auditLogs.length === 0) {
+      alert('Audit log is currently empty. No records to export.');
+      return;
+    }
+
+    const headers = ['Action ID', 'Incident ID', 'Recommended Action', 'Decision', 'Analyst Name', 'Timestamp'];
+    const rows = auditLogs.map(l => [
+      l.action_id,
+      l.incident_id,
+      `"${l.recommended_action.replace(/"/g, '""')}"`,
+      l.decision,
+      `"${l.analyst_name}"`,
+      l.timestamp
+    ]);
+
+    const csvContent = 'data:text/csv;charset=utf-8,' + [headers.join(','), ...rows.map(e => e.join(','))].join('\n');
+    const encodedUri = encodeURI(csvContent);
+    const link = document.createElement('a');
+    link.setAttribute('href', encodedUri);
+    link.setAttribute('download', `SENTRA_Audit_Log_${new Date().toISOString().split('T')[0]}.csv`);
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
   return (
     <div style={{
@@ -19,7 +89,7 @@ export const ApprovalsPage = () => {
       minHeight: 'calc(100vh - 60px)',
       transition: 'background-color 0.2s ease'
     }}>
-      {/* 1. Header (Matches Image 5) */}
+      {/* 1. Header */}
       <div style={{
         display: 'flex',
         alignItems: 'flex-start',
@@ -47,13 +117,13 @@ export const ApprovalsPage = () => {
             Approvals &amp; audit
           </h1>
           <p style={{ fontSize: '0.92rem', color: theme.textSecondary, margin: '0.35rem 0 0' }}>
-            An immutable record of every analyst decision.
+            An immutable record of every analyst decision. AI proposes, human decides.
           </p>
         </div>
 
         {/* Top-Right "Export log" Button */}
         <button
-          onClick={() => alert('Audit log exported to CSV / JSON format.')}
+          onClick={exportAuditLog}
           style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -71,11 +141,129 @@ export const ApprovalsPage = () => {
           }}
         >
           <IconDocument size={16} color={theme.textPrimary} />
-          <span>Export log</span>
+          <span>Export log ({auditLogs.length})</span>
         </button>
       </div>
 
-      {/* 2. Main Approvals Table Card (Matches Image 5) */}
+      {feedback && (
+        <div style={{
+          padding: '0.75rem 1.25rem',
+          marginBottom: '1.5rem',
+          borderRadius: '8px',
+          backgroundColor: isDark ? 'rgba(34, 197, 94, 0.15)' : '#f0fdf4',
+          border: '1px solid rgba(34, 197, 94, 0.3)',
+          color: '#22c55e',
+          fontSize: '0.875rem',
+          fontWeight: '600'
+        }}>
+          ✓ {feedback}
+        </div>
+      )}
+
+      {/* 2. Pending Actions Queue (If any) */}
+      {pendingActions.length > 0 && (
+        <div style={{ marginBottom: '2rem' }}>
+          <div style={{
+            fontSize: '0.82rem',
+            fontWeight: '700',
+            color: '#f59e0b',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            marginBottom: '0.75rem'
+          }}>
+            Awaiting Your Approval ({pendingActions.length})
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(360px, 1fr))', gap: '1rem' }}>
+            {pendingActions.map((inc) => (
+              <div
+                key={inc.incident_id}
+                style={{
+                  backgroundColor: theme.cardBg,
+                  border: `1px solid ${isDark ? 'rgba(245, 158, 11, 0.3)' : '#fde68a'}`,
+                  borderRadius: '12px',
+                  padding: '1.25rem',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  justifyContent: 'space-between'
+                }}
+              >
+                <div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem' }}>
+                    <span style={{ fontSize: '0.8rem', fontWeight: '800', color: '#3b82f6' }}>{inc.incident_id}</span>
+                    <span style={{
+                      fontSize: '0.68rem',
+                      fontWeight: '700',
+                      padding: '0.15rem 0.45rem',
+                      borderRadius: '4px',
+                      backgroundColor: isDark ? 'rgba(239, 68, 68, 0.2)' : '#fef2f2',
+                      color: '#ef4444'
+                    }}>
+                      {inc.severity}
+                    </span>
+                  </div>
+
+                  <div style={{ fontSize: '0.92rem', fontWeight: '700', color: theme.textPrimary, marginBottom: '0.35rem' }}>
+                    {inc.title}
+                  </div>
+
+                  <div style={{ fontSize: '0.82rem', color: theme.textSecondary, marginBottom: '1rem', lineHeight: 1.4 }}>
+                    Proposed: <strong style={{ color: theme.textPrimary }}>{inc.recommended_action}</strong>
+                  </div>
+                </div>
+
+                <div style={{ display: 'flex', gap: '0.5rem' }}>
+                  <button
+                    onClick={() => handleDecision(inc.incident_id, 'APPROVED')}
+                    style={{
+                      flex: 1,
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '0.4rem',
+                      padding: '0.5rem',
+                      borderRadius: '6px',
+                      border: 'none',
+                      backgroundColor: '#22c55e',
+                      color: '#ffffff',
+                      fontSize: '0.8rem',
+                      fontWeight: '700',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <IconCheck size={14} color="#ffffff" />
+                    Approve
+                  </button>
+
+                  <button
+                    onClick={() => handleDecision(inc.incident_id, 'REJECTED')}
+                    style={{
+                      flex: 1,
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '0.4rem',
+                      padding: '0.5rem',
+                      borderRadius: '6px',
+                      border: `1px solid ${theme.border}`,
+                      backgroundColor: theme.cardBg,
+                      color: '#ef4444',
+                      fontSize: '0.8rem',
+                      fontWeight: '700',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <IconX size={14} color="#ef4444" />
+                    Reject
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* 3. Immutable Audit Trail Table Card */}
       <div style={{
         backgroundColor: theme.cardBg,
         border: `1px solid ${theme.border}`,
@@ -101,74 +289,97 @@ export const ApprovalsPage = () => {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: '#3b82f6',
-            flexShrink: 0
+            color: '#3b82f6'
           }}>
-            <IconApprovalsShield size={18} color="#3b82f6" />
+            <IconApprovalsShield size={20} color="#3b82f6" />
           </div>
           <div>
-            <div style={{ fontSize: '0.9rem', fontWeight: '700', color: theme.textPrimary }}>
+            <h3 style={{ fontSize: '1rem', fontWeight: '700', color: theme.textPrimary, margin: 0 }}>
               Human-in-the-loop by design
-            </div>
-            <div style={{ fontSize: '0.8rem', color: theme.textSecondary, marginTop: '0.15rem' }}>
-              Sentra recommends. Your team decides. Every response is attributable and auditable.
-            </div>
+            </h3>
+            <p style={{ fontSize: '0.82rem', color: theme.textSecondary, margin: '0.2rem 0 0' }}>
+              Every remediation action requires explicit analyst sign-off before execution.
+            </p>
           </div>
         </div>
 
-        {/* Clean Empty State or Records Table */}
-        {decisions.length > 0 ? (
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
+        {/* Table / Empty State */}
+        {auditLogs.length > 0 ? (
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
             <thead>
               <tr style={{
                 borderBottom: `1px solid ${theme.border}`,
-                backgroundColor: theme.cardInner,
                 color: theme.textSecondary,
-                textAlign: 'left'
+                textAlign: 'left',
+                backgroundColor: isDark ? '#080c16' : '#f8fafc'
               }}>
-                <th style={{ padding: '0.85rem 2rem', fontWeight: '600' }}>TIME</th>
-                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '600' }}>INCIDENT</th>
-                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '600' }}>RECOMMENDED ACTION</th>
-                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '600' }}>DECISION</th>
-                <th style={{ padding: '0.85rem 2rem', fontWeight: '600' }}>ANALYST</th>
+                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '700', fontSize: '0.75rem' }}>TIME</th>
+                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '700', fontSize: '0.75rem' }}>INCIDENT</th>
+                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '700', fontSize: '0.75rem' }}>RECOMMENDED ACTION</th>
+                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '700', fontSize: '0.75rem' }}>DECISION</th>
+                <th style={{ padding: '0.85rem 1.5rem', fontWeight: '700', fontSize: '0.75rem' }}>ANALYST</th>
               </tr>
             </thead>
             <tbody>
-              {decisions.map((row, idx) => (
-                <tr key={idx} style={{ borderBottom: `1px solid ${isDark ? '#1e293b' : '#f1f5f9'}` }}>
-                  <td style={{ padding: '1rem 2rem', color: theme.textSecondary }}>{row.time}</td>
-                  <td style={{ padding: '1rem 1.5rem', color: '#3b82f6', fontWeight: '600' }}>{row.incident}</td>
-                  <td style={{ padding: '1rem 1.5rem', color: theme.textPrimary }}>{row.action}</td>
-                  <td style={{ padding: '1rem 1.5rem' }}>{row.decision}</td>
-                  <td style={{ padding: '1rem 2rem', color: theme.textPrimary }}>{row.analyst}</td>
+              {auditLogs.map((log, idx) => (
+                <tr
+                  key={idx}
+                  style={{
+                    borderBottom: `1px solid ${isDark ? '#1e293b' : '#f1f5f9'}`,
+                    transition: 'background 0.15s ease'
+                  }}
+                >
+                  <td style={{ padding: '1rem 1.5rem', color: theme.textSecondary, fontSize: '0.82rem' }}>
+                    {log.timestamp ? new Date(log.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : '—'}
+                  </td>
+                  <td style={{ padding: '1rem 1.5rem', fontWeight: '700', color: '#3b82f6' }}>
+                    {log.incident_id}
+                  </td>
+                  <td style={{ padding: '1rem 1.5rem', color: theme.textPrimary, fontWeight: '500' }}>
+                    {log.recommended_action}
+                  </td>
+                  <td style={{ padding: '1rem 1.5rem' }}>
+                    <span style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.35rem',
+                      padding: '0.2rem 0.6rem',
+                      borderRadius: '9999px',
+                      fontSize: '0.72rem',
+                      fontWeight: '700',
+                      backgroundColor: log.decision === 'APPROVED' ? (isDark ? 'rgba(34, 197, 94, 0.2)' : '#f0fdf4') : (isDark ? 'rgba(239, 68, 68, 0.2)' : '#fef2f2'),
+                      color: log.decision === 'APPROVED' ? '#22c55e' : '#ef4444'
+                    }}>
+                      {log.decision === 'APPROVED' ? '✓ APPROVED' : '✕ REJECTED'}
+                    </span>
+                  </td>
+                  <td style={{ padding: '1rem 1.5rem', color: theme.textSecondary, fontSize: '0.82rem' }}>
+                    {log.analyst_name}
+                  </td>
                 </tr>
               ))}
             </tbody>
           </table>
         ) : (
-          <div style={{
-            padding: '4rem 2rem',
-            textAlign: 'center',
-            backgroundColor: theme.cardInner
-          }}>
+          <div style={{ padding: '4rem 2rem', textAlign: 'center' }}>
             <div style={{
               width: '44px',
               height: '44px',
-              borderRadius: '10px',
-              backgroundColor: isDark ? 'rgba(37, 99, 235, 0.2)' : '#eff6ff',
+              borderRadius: '12px',
+              backgroundColor: isDark ? 'rgba(59, 130, 246, 0.15)' : '#eff6ff',
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
               marginBottom: '1rem',
               color: '#3b82f6'
             }}>
-              <IconApprovalsShield size={20} color="#3b82f6" />
+              <IconDocument size={22} color="#3b82f6" />
             </div>
             <h4 style={{ fontSize: '1rem', fontWeight: '700', color: theme.textPrimary, margin: '0 0 0.4rem 0' }}>
-              No decisions pending approval
+              No audit entries recorded yet
             </h4>
             <p style={{ fontSize: '0.82rem', color: theme.textSecondary, margin: 0, maxWidth: '440px', display: 'inline-block' }}>
-              When high-risk containment actions (e.g. host isolation or IP blocking) are suggested by SENTRA, they will appear here for analyst review.
+              When you approve or reject recommended mitigations in the Incidents view, an immutable audit trail will be generated here.
             </p>
           </div>
         )}

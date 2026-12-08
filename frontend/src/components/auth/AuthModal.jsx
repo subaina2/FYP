@@ -8,12 +8,13 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
   const [password, setPassword] = useState('');
   const [name, setName] = useState('');
   const [error, setError] = useState('');
+  const [loading, setLoading] = useState(false);
 
   const { login, signup } = useAuth();
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
@@ -22,16 +23,33 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
       return;
     }
 
-    if (isLogin) {
-      login(email.trim(), name.trim());
-    } else {
-      signup(name.trim(), email.trim());
+    if (!isLogin && !name.trim()) {
+      setError('Please enter your full name.');
+      return;
     }
 
-    setEmail('');
-    setPassword('');
-    setName('');
-    onClose();
+    if (!password.trim()) {
+      setError('Please enter your password.');
+      return;
+    }
+
+    setLoading(true);
+    let res;
+    if (isLogin) {
+      res = await login(email.trim(), password.trim());
+    } else {
+      res = await signup(name.trim(), email.trim(), password.trim());
+    }
+    setLoading(false);
+
+    if (res?.success) {
+      setEmail('');
+      setPassword('');
+      setName('');
+      onClose();
+    } else {
+      setError(res?.error || 'Authentication failed. Please verify credentials.');
+    }
   };
 
   return (
@@ -93,113 +111,116 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
 
         {error && (
           <div style={{
-            padding: '0.65rem',
+            padding: '0.65rem 0.85rem',
             marginBottom: '1rem',
             borderRadius: '6px',
             backgroundColor: 'rgba(239, 68, 68, 0.15)',
             border: '1px solid rgba(239, 68, 68, 0.3)',
             color: '#fca5a5',
-            fontSize: '0.8rem',
+            fontSize: '0.82rem',
             textAlign: 'center'
           }}>
             {error}
           </div>
         )}
 
-        <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem' }}>
+        <form onSubmit={handleSubmit}>
           {!isLogin && (
-            <div>
-              <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
-                Full Name / Callsign
+            <div style={{ marginBottom: '1.25rem' }}>
+              <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
+                Full Name
               </label>
               <input
                 type="text"
-                placeholder="e.g. Mehreen / Security Lead"
+                placeholder="Subaina Pervaiz"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 style={{
                   width: '100%',
                   padding: '0.75rem 1rem',
                   borderRadius: '8px',
-                  background: '#070c18',
-                  border: '1px solid #334155',
+                  border: '1px solid #1e293b',
+                  backgroundColor: '#080c16',
                   color: '#f8fafc',
                   fontSize: '0.9rem',
-                  outline: 'none'
+                  outline: 'none',
+                  boxSizing: 'border-box'
                 }}
               />
             </div>
           )}
 
-          <div>
-            <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
+          <div style={{ marginBottom: '1.25rem' }}>
+            <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
               Work Email
             </label>
             <input
               type="email"
-              placeholder="analyst@sentra.ai"
+              placeholder="analyst@enterprise.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              required
               style={{
                 width: '100%',
                 padding: '0.75rem 1rem',
                 borderRadius: '8px',
-                background: '#070c18',
-                border: '1px solid #334155',
+                border: '1px solid #1e293b',
+                backgroundColor: '#080c16',
                 color: '#f8fafc',
                 fontSize: '0.9rem',
-                outline: 'none'
+                outline: 'none',
+                boxSizing: 'border-box'
               }}
             />
           </div>
 
-          <div>
-            <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
+          <div style={{ marginBottom: '1.5rem' }}>
+            <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: '600', color: '#cbd5e1', marginBottom: '0.4rem' }}>
               Password
             </label>
             <input
               type="password"
-              placeholder="••••••••••••"
+              placeholder="••••••••"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              required
               style={{
                 width: '100%',
                 padding: '0.75rem 1rem',
                 borderRadius: '8px',
-                background: '#070c18',
-                border: '1px solid #334155',
+                border: '1px solid #1e293b',
+                backgroundColor: '#080c16',
                 color: '#f8fafc',
                 fontSize: '0.9rem',
-                outline: 'none'
+                outline: 'none',
+                boxSizing: 'border-box'
               }}
             />
           </div>
 
           <button
             type="submit"
+            disabled={loading}
             style={{
-              marginTop: '0.5rem',
-              padding: '0.8rem',
+              width: '100%',
+              padding: '0.85rem',
               borderRadius: '8px',
               border: 'none',
-              background: '#2563EB',
+              backgroundColor: '#3b82f6',
               color: '#ffffff',
-              fontWeight: '600',
               fontSize: '0.95rem',
-              cursor: 'pointer',
-              boxShadow: '0 4px 16px rgba(37, 99, 235, 0.4)'
+              fontWeight: '600',
+              cursor: loading ? 'not-allowed' : 'pointer',
+              opacity: loading ? 0.7 : 1,
+              transition: 'background 0.15s ease'
             }}
           >
-            {isLogin ? 'Sign In' : 'Start free →'}
+            {loading ? 'Authenticating...' : (isLogin ? 'Sign In' : 'Create Account')}
           </button>
         </form>
 
         <div style={{ textAlign: 'center', marginTop: '1.5rem', fontSize: '0.85rem', color: '#94a3b8' }}>
-          {isLogin ? "Don't have an account?" : 'Already have an account?'}
-          {' '}
+          {isLogin ? "Don't have an account? " : "Already have an account? "}
           <button
+            type="button"
             onClick={() => {
               setIsLogin(!isLogin);
               setError('');
@@ -210,10 +231,10 @@ export const AuthModal = ({ isOpen, onClose, initialMode = 'login' }) => {
               color: '#3b82f6',
               fontWeight: '600',
               cursor: 'pointer',
-              textDecoration: 'underline'
+              padding: 0
             }}
           >
-            {isLogin ? 'Start free' : 'Log in'}
+            {isLogin ? 'Sign up' : 'Sign in'}
           </button>
         </div>
       </div>
